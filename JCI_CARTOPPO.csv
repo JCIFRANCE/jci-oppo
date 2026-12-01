@@ -35,11 +35,11 @@ Nom court;Opportunités;Forme;NIVEAU;Individu;Entreprise;International;Communaut
 ;Directeur de commission;Equipe;L;20.0;0.0;0.0;80.0;20.0;60.0;0.0;20.0
 ;Mandat externe;Equipe;L, R, N;20.0;0.0;0.0;80.0;0.0;70.0;0.0;30.0
 ;Prendre des responsabilités en bureau national;Equipe;N;30.0;10.0;20.0;40.0;10.0;70.0;10.0;10.0
-;Devenir représentant JCI France pour la taskforce débats;Equipe;Z;30.0;20.0;50.0;0.0;40.0;30.0;0.0;30.0
+;Devenir représentant de JCI France au sein de l’une des Task Forces proposées par JCI Global;Equipe;Z;30.0;20.0;50.0;0.0;40.0;30.0;0.0;30.0
 ;Devenir ambassadeur JCI international human duties day;Equipe;M;10.0;0.0;60.0;30.0;10.0;60.0;0.0;30.0
 ;Devenir ambassadeur JCI RISE;Equipe;M;10.0;0.0;70.0;20.0;10.0;60.0;0.0;30.0
-;Prendre des responsabilités au board de l'European developpment council;Equipe;Z;30.0;20.0;50.0;0.0;10.0;70.0;10.0;10.0
-;Prendre des responsabilités au board mondial;Equipe;M;20.0;20.0;40.0;20.0;10.0;70.0;10.0;10.0
+;Prendre des responsabilités au sein du Board de l’European Development Council (EDC);Equipe;Z;30.0;20.0;50.0;0.0;10.0;70.0;10.0;10.0
+;Prendre des responsabilités au sein du Board mondial de JCI;Equipe;M;20.0;20.0;40.0;20.0;10.0;70.0;10.0;10.0
 ;Devenir sénateur JCI - sur dossier;Equipe;M;0.0;0.0;50.0;50.0;0.0;60.0;10.0;30.0
 ;Devenir charge de mission locale;Equipe;L;40.0;30.0;0.0;30.0;40.0;30.0;0.0;30.0
 ;Devenir assistant du président mondial;Equipe;M;50.0;0.0;50.0;0.0;40.0;0.0;20.0;40.0
@@ -55,14 +55,14 @@ Nom court;Opportunités;Forme;NIVEAU;Individu;Entreprise;International;Communaut
 ;Participer au congrès mondial JCI;Evenement;M;30.0;20.0;40.0;10.0;20.0;0.0;40.0;40.0
 ;Participer à l'European capitals meeting;Evenement;Z;30.0;10.0;40.0;20.0;20.0;0.0;40.0;40.0
 ;Participer à une conférence de zone JCI;Evenement;Z;30.0;20.0;40.0;10.0;30.0;0.0;30.0;40.0
-;"Participer à une ""JCI conférence"" (baltic, balkans, etc)";Evenement;Z;30.0;40.0;20.0;10.0;30.0;0.0;20.0;50.0
+;Participer à une conférence régionale JCI (ex. : Baltic Conference, Balkans Conference);Evenement;Z;30.0;40.0;20.0;10.0;30.0;0.0;20.0;50.0
 ;Faire participer ses enfants au JCI kids camp;Evenement;Z;80.0;0.0;20.0;0.0;40.0;0.0;20.0;40.0
 ;Participer à un journée de formation régionale;Evenement;R;100.0;0.0;0.0;0.0;60.0;0.0;10.0;30.0
 ;Participer à un congrès régional;Evenement;R;100.0;0.0;0.0;0.0;30.0;0.0;40.0;30.0
 ;Participer à là JCI European academy;Evenement;Z;100.0;0.0;0.0;0.0;70.0;0.0;0.0;30.0
 ;Participer à la francoformation;Evenement;M;80.0;0.0;20.0;0.0;40.0;0.0;20.0;40.0
 ;Participer au JCI Europe Know-How Transfer;Evenement;Z;70.0;10.0;10.0;10.0;60.0;0.0;0.0;40.0
-;Participer à la peace makers academy - JCI France;Evenement;M;40.0;0.0;30.0;30.0;60.0;0.0;0.0;40.0
+;Participer à la Peace Makers Academy - JCI France;Evenement;M;40.0;0.0;30.0;30.0;60.0;0.0;0.0;40.0
 ;Participer à la JCI European Debate academy - Scotland;Evenement;Z;100.0;0.0;0.0;0.0;60.0;0.0;0.0;40.0
 ;Participer à la globals goals academy - JCI Geneve;Evenement;M;40.0;20.0;20.0;20.0;50.0;0.0;10.0;40.0
 ;Participer à la strategy academy - JCI Finland;Evenement;Z;40.0;30.0;20.0;10.0;50.0;0.0;10.0;40.0
@@ -90,7 +90,7 @@ Nom court;Opportunités;Forme;NIVEAU;Individu;Entreprise;International;Communaut
 ;Animer des formations en tant que formateur leader;Formation et Atelier;L, R, N;50.0;0.0;0.0;50.0;0.0;80.0;0.0;20.0
 ;Coacher des formateurs JCEF en tant que formateur mentor;Formation et Atelier;N;100.0;0.0;0.0;0.0;0.0;80.0;0.0;20.0
 ;Concevoir ou mettre à jour des formations;Formation et Atelier;N;100.0;0.0;0.0;0.0;20.0;80.0;0.0;0.0
-;Participer à la JCI japan academy;Formation et Atelier;M;80.0;0.0;20.0;0.0;40.0;0.0;0.0;60.0
+;Participer à la JCI Japan academy;Formation et Atelier;M;80.0;0.0;20.0;0.0;40.0;0.0;0.0;60.0
 ;Participer au backpack project;Initiatives et Programmes;Z;0.0;10.0;50.0;40.0;0.0;0.0;0.0;100.0
 ;"Participer à l'initiative ""JCI business scaling program""";Initiatives et Programmes;M;20.0;70.0;10.0;0.0;80.0;0.0;0.0;20.0
 ;Participer à l'initiative JCI in business;Initiatives et Programmes;M;20.0;50.0;30.0;0.0;20.0;0.0;0.0;80.0
